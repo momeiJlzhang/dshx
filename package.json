@@ -1,0 +1,20 @@
+{
+  "name": "dshx-desktop-plugin",
+  "version": "0.1.29-local.17",
+  "type": "module",
+  "description": "DSHX 智能调度 · DeepSeek Harness 桌面插件",
+  "license": "UNLICENSED",
+  "bin": { "dshx": "scripts/daily.mjs" },
+  "files": [
+    "plugin/",
+    "src/",
+    "scripts/daily.mjs",
+    "docs/"
+  ],
+  "scripts": {
+    "test": "node --test --test-concurrency=4 test/*.test.mjs",
+    "status": "node scripts/daily.mjs status",
+    "pack:local": "node scripts/pack.mjs"
+  },
+  "engines": { "node": ">=24.9.0" }
+}

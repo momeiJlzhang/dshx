@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+.env*
+*.log
+*.tgz
+*.zip
+*.zip.sha256
+.local/
+.dsh/
+coverage/
+/交付/
